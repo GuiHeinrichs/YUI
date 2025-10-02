@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --bg-gradient: linear-gradient(135deg,#f9f5f2,#f2e8e1); }
+.dark { --bg-gradient: linear-gradient(135deg,#1f1a18,#48281f); }
+body { background: var(--bg-gradient); font-feature-settings: "liga" 1, "kern" 1; -webkit-font-smoothing: antialiased; }
+
+/* Base refinements */
+@layer base {
+  h1,h2,h3,h4 { font-weight:600; letter-spacing:-0.02em; }
+  body { font-size:14px; }
+}
+@layer utilities {
+  .text-balance { text-wrap:balance; }
+}
